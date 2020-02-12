@@ -6,3 +6,7 @@
 
 - [ ] リスト
 - [ ] できるかな
+
+```php:index.php
+echo "test messages";
+```
